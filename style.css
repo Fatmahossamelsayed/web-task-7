@@ -1,0 +1,49 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.4;
+}
+h1{
+    color: red;
+}
+.description{
+    color: rgb(54, 54, 105);
+    font-weight: bold;
+}
+.comment{
+    background-color: gray;
+    color: white;
+    margin: 0;
+    padding: 2px;
+}
+.break{
+    color: green;
+}
+.advice1{
+        background-color: rgb(139, 35, 120);
+    color: white;
+        margin: 0;
+    padding: 2px;
+}
+.advice2{
+    background-color: rgb(139, 35, 120);
+    color: white;
+    margin: 0;
+    padding: 2px;
+}
+.quiz {
+    background-color: aquamarine;
+    color: black;
+    margin: 0;
+    padding: 2px;
+}
+.assignment {
+    color: brown;
+    margin-top: 20px;
+}
+.create{
+    color: rgb(113, 0, 141);
+    font-weight: bold;
+}
+.assignments{
+    color: rgba(255, 0, 0, 0.5);
+}
